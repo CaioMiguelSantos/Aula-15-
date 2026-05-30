@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Components - Template no HTML</title>
+    <!-- Importação do script do componente com 'defer' -->
+    <script src="PopupInfo.js" defer></script> 
+</head>
+
+<body>
+
+    <!-- O Componente em uso (Light DOM) -->
+    <div>
+        <popup-info>
+         
+
+        </popup-info>
+    </div>
+    
+     <template id="profile-card-template">
+        <style>
+            .card {
+                border: 12px solid #ff0000;
+                border-radius:155px;
+                padding: 15px;
+                width: 150px;
+                text-align: center;
+                margin: 10px;
+                font-family: Arial, sans-serif;
+                box-shadow: 0 250px 250px rgba(185, 206, 0, 0.2);
+            }
+
+            .card img {
+                width: 120px;
+                height: 120px;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+        </style>
+
+            
+       <div></div>
+            
+    </span>    
+            <slot name="nome">
+                <h2>Usuário Anônimo</h2>
+            </slot>
+
+            <slot name="biografia">
+                <p>Sem biografia</p>
+            </slot>
+        </div>
+    </template>
+
+
+    <profile-card>  
+        <img
+            slot="foto"
+            src="pessoa.jfif" width="75px" 
+            
+            alt="Caio Miguel">
+    </img>
+        <h2 slot="nome">Caio Miguel Almeida Alves Dias Santos</h2>
+
+        <p slot="biografia">
+   Sem biografia
+        </p>
+
+
+    <script type="module" src="java.js"></script>
+   <span class="wrapper">
+            <span class="icon" tabindex="0">
+                <img src="pessoa.jfif" alt="Ícone de Informação">
+            </span>
+            <span class="info">
+                 <!-- Ponto de transclusão para árvores DOM fornecidas pelo usuário -->
+                <slot name="meu-texto">texto textatico</slot>
+            </span>
+        </span>
+    </template>
+
+</body>
+</html>
+</body>
+</html>
+
+
+
